@@ -25,4 +25,4 @@ jobs:
       - name: Smoke test CLI
         run: |
           cashflow hello
-          cashflow run --week-start 2026-01-06
+          python -m pytest -q tests
